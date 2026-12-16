@@ -158,7 +158,7 @@ else if (size >= MAX_SIZE)
 isCorrect = 0;
 }
 // код или балл вне допустимого диапазона
-else if (id < MIN_ID  id > MAX_ID  score < MIN_SCORE || score > MAX_SCORE)
+else if (id < MIN_ID || id > MAX_ID || score < MIN_SCORE || score > MAX_SCORE)
 {
 isCorrect = 0;
 }
